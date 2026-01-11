@@ -47,4 +47,4 @@ Performance Overview
 
 Customer Segmentation
 
-Revenue Trends & Scenarios
+Revenue Trends & Scenario
